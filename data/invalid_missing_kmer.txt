@@ -1,0 +1,5 @@
+# INVALID: one k-mer missing (coverage gap) -> graph splits
+ACGT
+CGTT
+TTGC
+TGCA

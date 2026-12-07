@@ -1,0 +1,4 @@
+# INVALID: node AA has out=3, in=0 (|out-in|>1)
+AAC
+AAG
+AAT

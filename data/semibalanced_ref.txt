@@ -1,0 +1,6 @@
+# semi-balanced, unique reconstruction (reference ACGTTGCA, k=4, shuffled)
+TGCA
+ACGT
+TTGC
+CGTT
+GTTG

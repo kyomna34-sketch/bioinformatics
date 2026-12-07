@@ -1,0 +1,4 @@
+# duplicate k-mers kept as parallel self-loops (reference AAAAA, k=3)
+AAA
+AAA
+AAA

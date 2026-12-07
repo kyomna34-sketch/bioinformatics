@@ -1,0 +1,15 @@
+# semi-balanced but AMBIGUOUS: repeated 2-mers TG and AT (reference TAATGCCATGGGATGT, k=3)
+GAT
+ATG
+GGA
+GCC
+ATG
+CAT
+ATG
+TGC
+TAA
+GGG
+CCA
+TGT
+TGG
+AAT

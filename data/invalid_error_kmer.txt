@@ -1,0 +1,6 @@
+# INVALID: one sequencing-error k-mer substituted
+ACGT
+CGTT
+GTAG
+TTGC
+TGCA

@@ -1,0 +1,6 @@
+# INVALID: every node balanced, but two disconnected components (a circuit + a self-loop)
+ACG
+CGT
+GTA
+TAC
+TTT

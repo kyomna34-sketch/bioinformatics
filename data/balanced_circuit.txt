@@ -1,0 +1,5 @@
+# balanced: Eulerian circuit (circular genome ACGTA...), k=3
+ACG
+CGT
+GTA
+TAC
