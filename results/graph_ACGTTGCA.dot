@@ -1,0 +1,8 @@
+digraph G {
+  rankdir=LR;
+  "ACG" -> "CGT" [label="ACGT"];
+  "CGT" -> "GTT" [label="CGTT"];
+  "GTT" -> "TTG" [label="GTTG"];
+  "TGC" -> "GCA" [label="TGCA"];
+  "TTG" -> "TGC" [label="TTGC"];
+}
