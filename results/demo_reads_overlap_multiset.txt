@@ -1,0 +1,22 @@
+== K-mers ==
+total=6 distinct=5 repeated=1
+  GTTG x2
+== Graph ==
+k=4, nodes=6, edges=6, distinct_edges=5, parallel_edges_extra=1, self_loops=0
+== Adjacency ==
+ACG -> CGT
+CGT -> GTT
+GTT -> TTG (x2)
+TGC -> GCA
+TTG -> TGC
+== Degrees ==
+node            in  out  out-in
+ACG              0    1      +1
+CGT              1    1      +0
+GCA              1    0      -1
+GTT              1    2      +1
+TGC              1    1      +0
+TTG              2    1      -1
+== Eulerian check ==
+INVALID: 2 start-like and 2 end-like nodes (need 0/0 or 1/1)
+RESULT: rejected - no single traversal uses every edge exactly once.

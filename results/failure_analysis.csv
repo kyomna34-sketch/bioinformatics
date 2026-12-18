@@ -1,0 +1,7 @@
+scenario,k,edges,result,reason
+complete k-mer multiset (control),5,55,path,"semi-balanced: one start, one end"
+one k-mer missing (coverage gap),5,54,invalid,2 start-like and 2 end-like nodes (need 0/0 or 1/1)
+one k-mer with a sequencing error,5,55,invalid,2 start-like and 2 end-like nodes (need 0/0 or 1/1)
+one extra duplicate k-mer,5,56,invalid,2 start-like and 2 end-like nodes (need 0/0 or 1/1)
+two overlapping reads (multiplicity kept),5,61,invalid,2 start-like and 2 end-like nodes (need 0/0 or 1/1)
+two overlapping reads (distinct k-mers),5,52,invalid,3 start-like and 3 end-like nodes (need 0/0 or 1/1)

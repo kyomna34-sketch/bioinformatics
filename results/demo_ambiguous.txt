@@ -1,0 +1,69 @@
+== K-mers ==
+total=14 distinct=12 repeated=1
+  ATG x3
+== Graph ==
+k=3, nodes=10, edges=14, distinct_edges=12, parallel_edges_extra=2, self_loops=1
+== Adjacency ==
+AA -> AT
+AT -> TG (x3)
+CA -> AT
+CC -> CA
+GA -> AT
+GC -> CC
+GG -> GA, GG
+TA -> AA
+TG -> GC, GG, GT
+== Degrees ==
+node            in  out  out-in
+AA               1    1      +0
+AT               3    3      +0
+CA               1    1      +0
+CC               1    1      +0
+GA               1    1      +0
+GC               1    1      +0
+GG               2    2      +0
+GT               1    0      -1
+TA               0    1      +1
+TG               3    3      +0
+== Eulerian check ==
+PATH: semi-balanced: one start, one end
+start=TA end=GT
+== Hierholzer trace ==
+walk  TA -> AA      stack=['TA', 'AA']
+walk  AA -> AT      stack=['TA', 'AA', 'AT']
+walk  AT -> TG      stack=['TA', 'AA', 'AT', 'TG']
+walk  TG -> GG      stack=['TA', 'AA', 'AT', 'TG', 'GG']
+walk  GG -> GG      stack=['TA', 'AA', 'AT', 'TG', 'GG', 'GG']
+walk  GG -> GA      stack=['TA', 'AA', 'AT', 'TG', 'GG', 'GG', 'GA']
+walk  GA -> AT      stack=['TA', 'AA', 'AT', 'TG', 'GG', 'GG', 'GA', 'AT']
+walk  AT -> TG      stack=['TA', 'AA', 'AT', 'TG', 'GG', 'GG', 'GA', 'AT', 'TG']
+walk  TG -> GT      stack=['TA', 'AA', 'AT', 'TG', 'GG', 'GG', 'GA', 'AT', 'TG', 'GT']
+stuck at GT: move to path   path(reversed)=['GT']
+walk  TG -> GC      stack=['TA', 'AA', 'AT', 'TG', 'GG', 'GG', 'GA', 'AT', 'TG', 'GC']
+walk  GC -> CC      stack=['TA', 'AA', 'AT', 'TG', 'GG', 'GG', 'GA', 'AT', 'TG', 'GC', 'CC']
+walk  CC -> CA      stack=['TA', 'AA', 'AT', 'TG', 'GG', 'GG', 'GA', 'AT', 'TG', 'GC', 'CC', 'CA']
+walk  CA -> AT      stack=['TA', 'AA', 'AT', 'TG', 'GG', 'GG', 'GA', 'AT', 'TG', 'GC', 'CC', 'CA', 'AT']
+walk  AT -> TG      stack=['TA', 'AA', 'AT', 'TG', 'GG', 'GG', 'GA', 'AT', 'TG', 'GC', 'CC', 'CA', 'AT', 'TG']
+stuck at TG: move to path   path(reversed)=['GT', 'TG']
+stuck at AT: move to path   path(reversed)=['GT', 'TG', 'AT']
+stuck at CA: move to path   path(reversed)=['GT', 'TG', 'AT', 'CA']
+stuck at CC: move to path   path(reversed)=['GT', 'TG', 'AT', 'CA', 'CC']
+stuck at GC: move to path   path(reversed)=['GT', 'TG', 'AT', 'CA', 'CC', 'GC']
+stuck at TG: move to path   path(reversed)=['GT', 'TG', 'AT', 'CA', 'CC', 'GC', 'TG']
+stuck at AT: move to path   path(reversed)=['GT', 'TG', 'AT', 'CA', 'CC', 'GC', 'TG', 'AT']
+stuck at GA: move to path   path(reversed)=['GT', 'TG', 'AT', 'CA', 'CC', 'GC', 'TG', 'AT', 'GA']
+stuck at GG: move to path   path(reversed)=['GT', 'TG', 'AT', 'CA', 'CC', 'GC', 'TG', 'AT', 'GA', 'GG']
+stuck at GG: move to path   path(reversed)=['GT', 'TG', 'AT', 'CA', 'CC', 'GC', 'TG', 'AT', 'GA', 'GG', 'GG']
+stuck at TG: move to path   path(reversed)=['GT', 'TG', 'AT', 'CA', 'CC', 'GC', 'TG', 'AT', 'GA', 'GG', 'GG', 'TG']
+stuck at AT: move to path   path(reversed)=['GT', 'TG', 'AT', 'CA', 'CC', 'GC', 'TG', 'AT', 'GA', 'GG', 'GG', 'TG', 'AT']
+stuck at AA: move to path   path(reversed)=['GT', 'TG', 'AT', 'CA', 'CC', 'GC', 'TG', 'AT', 'GA', 'GG', 'GG', 'TG', 'AT', 'AA']
+stuck at TA: move to path   path(reversed)=['GT', 'TG', 'AT', 'CA', 'CC', 'GC', 'TG', 'AT', 'GA', 'GG', 'GG', 'TG', 'AT', 'AA', 'TA']
+== Traversal ==
+TA -> AA -> AT -> TG -> GG -> GG -> GA -> AT -> TG -> GC -> CC -> CA -> AT -> TG -> GT
+all 14 edges used exactly once: True
+== Assembly ==
+TAATGGGATGCCATGT
+== Ambiguity ==
+distinct valid assemblies: 2
+  TAATGCCATGGGATGT
+  TAATGGGATGCCATGT

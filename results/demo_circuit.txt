@@ -1,0 +1,25 @@
+== K-mers ==
+total=4 distinct=4 repeated=0
+== Graph ==
+k=3, nodes=4, edges=4, distinct_edges=4, parallel_edges_extra=0, self_loops=0
+== Adjacency ==
+AC -> CG
+CG -> GT
+GT -> TA
+TA -> AC
+== Degrees ==
+node            in  out  out-in
+AC               1    1      +0
+CG               1    1      +0
+GT               1    1      +0
+TA               1    1      +0
+== Eulerian check ==
+CIRCUIT: balanced: Eulerian circuit
+start=AC end=AC
+== Traversal ==
+AC -> CG -> GT -> TA -> AC
+all 4 edges used exactly once: True
+== Assembly ==
+ACGTAC
+== Ambiguity ==
+distinct valid assemblies: 1

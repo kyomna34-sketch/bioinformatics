@@ -1,0 +1,23 @@
+== K-mers ==
+total=5 distinct=5 repeated=0
+== Graph ==
+k=4, nodes=8, edges=5, distinct_edges=5, parallel_edges_extra=0, self_loops=0
+== Adjacency ==
+ACG -> CGT
+CGT -> GTT
+GTA -> TAG
+TGC -> GCA
+TTG -> TGC
+== Degrees ==
+node            in  out  out-in
+ACG              0    1      +1
+CGT              1    1      +0
+GCA              1    0      -1
+GTA              0    1      +1
+GTT              1    0      -1
+TAG              1    0      -1
+TGC              1    1      +0
+TTG              0    1      +1
+== Eulerian check ==
+INVALID: 3 start-like and 3 end-like nodes (need 0/0 or 1/1)
+RESULT: rejected - no single traversal uses every edge exactly once.

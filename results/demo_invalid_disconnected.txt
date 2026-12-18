@@ -1,0 +1,20 @@
+== K-mers ==
+total=5 distinct=5 repeated=0
+== Graph ==
+k=3, nodes=5, edges=5, distinct_edges=5, parallel_edges_extra=0, self_loops=1
+== Adjacency ==
+AC -> CG
+CG -> GT
+GT -> TA
+TA -> AC
+TT -> TT
+== Degrees ==
+node            in  out  out-in
+AC               1    1      +0
+CG               1    1      +0
+GT               1    1      +0
+TA               1    1      +0
+TT               1    1      +0
+== Eulerian check ==
+INVALID: edges are not in one connected component
+RESULT: rejected - no single traversal uses every edge exactly once.

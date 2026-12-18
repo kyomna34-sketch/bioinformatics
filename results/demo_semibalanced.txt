@@ -1,0 +1,43 @@
+== K-mers ==
+total=5 distinct=5 repeated=0
+== Graph ==
+k=4, nodes=6, edges=5, distinct_edges=5, parallel_edges_extra=0, self_loops=0
+== Adjacency ==
+ACG -> CGT
+CGT -> GTT
+GTT -> TTG
+TGC -> GCA
+TTG -> TGC
+== Degrees ==
+node            in  out  out-in
+ACG              0    1      +1
+CGT              1    1      +0
+GCA              1    0      -1
+GTT              1    1      +0
+TGC              1    1      +0
+TTG              1    1      +0
+== Eulerian check ==
+PATH: semi-balanced: one start, one end
+start=ACG end=GCA
+== Hierholzer trace ==
+walk  ACG -> CGT      stack=['ACG', 'CGT']
+walk  CGT -> GTT      stack=['ACG', 'CGT', 'GTT']
+walk  GTT -> TTG      stack=['ACG', 'CGT', 'GTT', 'TTG']
+walk  TTG -> TGC      stack=['ACG', 'CGT', 'GTT', 'TTG', 'TGC']
+walk  TGC -> GCA      stack=['ACG', 'CGT', 'GTT', 'TTG', 'TGC', 'GCA']
+stuck at GCA: move to path   path(reversed)=['GCA']
+stuck at TGC: move to path   path(reversed)=['GCA', 'TGC']
+stuck at TTG: move to path   path(reversed)=['GCA', 'TGC', 'TTG']
+stuck at GTT: move to path   path(reversed)=['GCA', 'TGC', 'TTG', 'GTT']
+stuck at CGT: move to path   path(reversed)=['GCA', 'TGC', 'TTG', 'GTT', 'CGT']
+stuck at ACG: move to path   path(reversed)=['GCA', 'TGC', 'TTG', 'GTT', 'CGT', 'ACG']
+== Traversal ==
+ACG -> CGT -> GTT -> TTG -> TGC -> GCA
+all 5 edges used exactly once: True
+== Assembly ==
+ACGTTGCA
+== Ambiguity ==
+distinct valid assemblies: 1
+== Evaluation vs reference ==
+{'exact': True, 'edit_distance': 0, 'len_assembled': 8, 'len_reference': 8}
+reference among valid assemblies: True

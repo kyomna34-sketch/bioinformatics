@@ -1,0 +1,15 @@
+== K-mers ==
+total=3 distinct=3 repeated=0
+== Graph ==
+k=3, nodes=4, edges=3, distinct_edges=3, parallel_edges_extra=0, self_loops=0
+== Adjacency ==
+AA -> AC, AG, AT
+== Degrees ==
+node            in  out  out-in
+AA               0    3      +3
+AC               1    0      -1
+AG               1    0      -1
+AT               1    0      -1
+== Eulerian check ==
+INVALID: |out-in| > 1 at ['AA']
+RESULT: rejected - no single traversal uses every edge exactly once.

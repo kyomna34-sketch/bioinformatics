@@ -1,0 +1,127 @@
+== K-mers ==
+total=53 distinct=53 repeated=0
+== Graph ==
+k=7, nodes=54, edges=53, distinct_edges=53, parallel_edges_extra=0, self_loops=0
+== Adjacency ==
+AACGGC -> ACGGCT
+ACGGCT -> CGGCTA
+ACGTTA -> CGTTAG
+AGCATC -> GCATCG
+AGCTAG -> GCTAGG
+AGGATC -> GGATCC
+AGGCTA -> GGCTAA
+ATCCGA -> TCCGAT
+ATCGGA -> TCGGAT
+ATCGTT -> TCGTTA
+ATGGCG -> TGGCGT
+ATTCAG -> TTCAGG
+CAGGCT -> AGGCTA
+CATCGG -> ATCGGA
+CCGATC -> CGATCG
+CGATCG -> GATCGT
+CGGATT -> GGATTC
+CGGCTA -> GGCTAG
+CGTACG -> GTACGT
+CGTTAA -> GTTAAC
+CGTTAG -> GTTAGC
+CTAAGC -> TAAGCT
+CTAGCA -> TAGCAT
+CTAGGA -> TAGGAT
+GATCCG -> ATCCGA
+GATCGT -> ATCGTT
+GATTCA -> ATTCAG
+GCATCG -> CATCGG
+GCGTAC -> CGTACG
+GCTAAG -> CTAAGC
+GCTAGC -> CTAGCA
+GCTAGG -> CTAGGA
+GGATCC -> GATCCG
+GGATTC -> GATTCA
+GGCGTA -> GCGTAC
+GGCTAA -> GCTAAG
+GGCTAG -> GCTAGC
+GTACGT -> TACGTT
+GTTAAC -> TTAACG
+GTTAGC -> TTAGCT
+TAACGG -> AACGGC
+TACGTT -> ACGTTA
+TAGCAT -> AGCATC
+TAGCTA -> AGCTAG
+TAGGAT -> AGGATC
+TCAGGC -> CAGGCT
+TCCGAT -> CCGATC
+TCGGAT -> CGGATT
+TCGTTA -> CGTTAA
+TGGCGT -> GGCGTA
+TTAACG -> TAACGG
+TTAGCT -> TAGCTA
+TTCAGG -> TCAGGC
+== Degrees ==
+node            in  out  out-in
+AACGGC           1    1      +0
+ACGGCT           1    1      +0
+ACGTTA           1    1      +0
+AGCATC           1    1      +0
+AGCTAG           1    1      +0
+AGGATC           1    1      +0
+AGGCTA           1    1      +0
+ATCCGA           1    1      +0
+ATCGGA           1    1      +0
+ATCGTT           1    1      +0
+ATGGCG           0    1      +1
+ATTCAG           1    1      +0
+CAGGCT           1    1      +0
+CATCGG           1    1      +0
+CCGATC           1    1      +0
+CGATCG           1    1      +0
+CGGATT           1    1      +0
+CGGCTA           1    1      +0
+CGTACG           1    1      +0
+CGTTAA           1    1      +0
+CGTTAG           1    1      +0
+CTAAGC           1    1      +0
+CTAGCA           1    1      +0
+CTAGGA           1    1      +0
+GATCCG           1    1      +0
+GATCGT           1    1      +0
+GATTCA           1    1      +0
+GCATCG           1    1      +0
+GCGTAC           1    1      +0
+GCTAAG           1    1      +0
+GCTAGC           1    1      +0
+GCTAGG           1    1      +0
+GGATCC           1    1      +0
+GGATTC           1    1      +0
+GGCGTA           1    1      +0
+GGCTAA           1    1      +0
+GGCTAG           1    1      +0
+GTACGT           1    1      +0
+GTTAAC           1    1      +0
+GTTAGC           1    1      +0
+TAACGG           1    1      +0
+TAAGCT           1    0      -1
+TACGTT           1    1      +0
+TAGCAT           1    1      +0
+TAGCTA           1    1      +0
+TAGGAT           1    1      +0
+TCAGGC           1    1      +0
+TCCGAT           1    1      +0
+TCGGAT           1    1      +0
+TCGTTA           1    1      +0
+TGGCGT           1    1      +0
+TTAACG           1    1      +0
+TTAGCT           1    1      +0
+TTCAGG           1    1      +0
+== Eulerian check ==
+PATH: semi-balanced: one start, one end
+start=ATGGCG end=TAAGCT
+== Traversal ==
+ATGGCG -> TGGCGT -> GGCGTA -> GCGTAC -> CGTACG -> GTACGT -> TACGTT -> ACGTTA -> CGTTAG -> GTTAGC -> TTAGCT -> TAGCTA -> AGCTAG -> GCTAGG -> CTAGGA -> TAGGAT -> AGGATC -> GGATCC -> GATCCG -> ATCCGA -> TCCGAT -> CCGATC -> CGATCG -> GATCGT -> ATCGTT -> TCGTTA -> CGTTAA -> GTTAAC -> TTAACG -> TAACGG -> AACGGC -> ACGGCT -> CGGCTA -> GGCTAG -> GCTAGC -> CTAGCA -> TAGCAT -> AGCATC -> GCATCG -> CATCGG -> ATCGGA -> TCGGAT -> CGGATT -> GGATTC -> GATTCA -> ATTCAG -> TTCAGG -> TCAGGC -> CAGGCT -> AGGCTA -> GGCTAA -> GCTAAG -> CTAAGC -> TAAGCT
+all 53 edges used exactly once: True
+== Assembly ==
+ATGGCGTACGTTAGCTAGGATCCGATCGTTAACGGCTAGCATCGGATTCAGGCTAAGCT
+== Ambiguity ==
+distinct valid assemblies: 1
+== Evaluation vs reference ==
+{'exact': True, 'edit_distance': 0, 'len_assembled': 59, 'len_reference': 59}
+reference among valid assemblies: True
